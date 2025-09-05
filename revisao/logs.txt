@@ -1,0 +1,87 @@
+Menu de Opções:
+1. Cadastrar Alunos
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção: 1
+Digite o nome do aluno: Maciel
+Digite o e-mail do aluno: maciel@email.com 
+Digite o curso do aluno: GES
+Aluno Maciel de matricula GES1 cadastrado com sucesso!
+
+Menu de Opções:
+1. Cadastrar Alunos
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção: 1
+Digite o nome do aluno: Vitor
+Digite o e-mail do aluno: vitor@email.com
+Digite o curso do aluno: GES
+Aluno Vitor de matricula GES2 cadastrado com sucesso!
+
+Menu de Opções:
+1. Cadastrar Alunos
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção: 1
+Digite o nome do aluno: Pedro
+Digite o e-mail do aluno: pedro@email.com 
+Digite o curso do aluno: GEC
+Aluno Pedro de matricula GEC1 cadastrado com sucesso!
+
+Menu de Opções:
+1. Cadastrar Alunos
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção: 2
+Nome: Maciel, E-mail: maciel@email.com, Curso: GES, Matricula: GES1
+Nome: Vitor, E-mail: vitor@email.com, Curso: GES, Matricula: GES2
+Nome: Pedro, E-mail: pedro@email.com, Curso: GEC, Matricula: GEC1
+
+Menu de Opções:
+1. Cadastrar Alunos
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção: 3
+Digite o nome do aluno a ser atualizado: Maciel
+Digite o novo e-mail: maciel2@gmail.com
+Digite o novo curso: GEB
+Aluno atualizado com sucesso!
+
+Menu de Opções:
+1. Cadastrar Alunos
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção: 4
+Digite o nome do aluno a ser removido: Vitor
+Aluno removido com sucesso!
+
+Menu de Opções:
+1. Cadastrar Alunos
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção: 2
+Nome: Maciel, E-mail: maciel2@gmail.com, Curso: GEB, Matricula: GEB1
+Nome: Pedro, E-mail: pedro@email.com, Curso: GEC, Matricula: GEC1
+
+Menu de Opções:
+1. Cadastrar Alunos
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção: 5
+Saindo...
